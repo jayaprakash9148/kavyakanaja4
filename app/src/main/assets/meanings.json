@@ -1,0 +1,608 @@
+[
+    {
+        "word":  "ಬೆಳಕು",
+        "kannadaMeaning":  "ಬೆಳಕು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಬೆಳಕು, emotion, image, or experience.",
+        "pronunciation":  "ಬೆಳಕು"
+    },
+    {
+        "word":  "ದಾರಿ",
+        "kannadaMeaning":  "ದಾರಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ದಾರಿ, emotion, image, or experience.",
+        "pronunciation":  "ದಾರಿ"
+    },
+    {
+        "word":  "ಮಣ್ಣು",
+        "kannadaMeaning":  "ಮಣ್ಣು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮಣ್ಣು, emotion, image, or experience.",
+        "pronunciation":  "ಮಣ್ಣು"
+    },
+    {
+        "word":  "ಗೀತೆ",
+        "kannadaMeaning":  "ಗೀತೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಗೀತೆ, emotion, image, or experience.",
+        "pronunciation":  "ಗೀತೆ"
+    },
+    {
+        "word":  "ಕರುಣೆ",
+        "kannadaMeaning":  "ಕರುಣೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕರುಣೆ, emotion, image, or experience.",
+        "pronunciation":  "ಕರುಣೆ"
+    },
+    {
+        "word":  "ಹನಿ",
+        "kannadaMeaning":  "ಹನಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಹನಿ, emotion, image, or experience.",
+        "pronunciation":  "ಹನಿ"
+    },
+    {
+        "word":  "ಮನ",
+        "kannadaMeaning":  "ಮನ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮನ, emotion, image, or experience.",
+        "pronunciation":  "ಮನ"
+    },
+    {
+        "word":  "ಮಂದಿರ",
+        "kannadaMeaning":  "ಮಂದಿರ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮಂದಿರ, emotion, image, or experience.",
+        "pronunciation":  "ಮಂದಿರ"
+    },
+    {
+        "word":  "ಹಸಿರು",
+        "kannadaMeaning":  "ಹಸಿರು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಹಸಿರು, emotion, image, or experience.",
+        "pronunciation":  "ಹಸಿರು"
+    },
+    {
+        "word":  "ಕನಸು",
+        "kannadaMeaning":  "ಕನಸು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕನಸು, emotion, image, or experience.",
+        "pronunciation":  "ಕನಸು"
+    },
+    {
+        "word":  "ನದಿ",
+        "kannadaMeaning":  "ನದಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ನದಿ, emotion, image, or experience.",
+        "pronunciation":  "ನದಿ"
+    },
+    {
+        "word":  "ನಾದ",
+        "kannadaMeaning":  "ನಾದ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ನಾದ, emotion, image, or experience.",
+        "pronunciation":  "ನಾದ"
+    },
+    {
+        "word":  "ಮೌನ",
+        "kannadaMeaning":  "ಮೌನ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮೌನ, emotion, image, or experience.",
+        "pronunciation":  "ಮೌನ"
+    },
+    {
+        "word":  "ಮಾತು",
+        "kannadaMeaning":  "ಮಾತು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮಾತು, emotion, image, or experience.",
+        "pronunciation":  "ಮಾತು"
+    },
+    {
+        "word":  "ಆಕಾಶ",
+        "kannadaMeaning":  "ಆಕಾಶ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಆಕಾಶ, emotion, image, or experience.",
+        "pronunciation":  "ಆಕಾಶ"
+    },
+    {
+        "word":  "ಅಂಚು",
+        "kannadaMeaning":  "ಅಂಚು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಅಂಚು, emotion, image, or experience.",
+        "pronunciation":  "ಅಂಚು"
+    },
+    {
+        "word":  "ನಾಡು",
+        "kannadaMeaning":  "ನಾಡು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ನಾಡು, emotion, image, or experience.",
+        "pronunciation":  "ನಾಡು"
+    },
+    {
+        "word":  "ನೆನಪು",
+        "kannadaMeaning":  "ನೆನಪು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ನೆನಪು, emotion, image, or experience.",
+        "pronunciation":  "ನೆನಪು"
+    },
+    {
+        "word":  "ಭಕ್ತಿ",
+        "kannadaMeaning":  "ಭಕ್ತಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಭಕ್ತಿ, emotion, image, or experience.",
+        "pronunciation":  "ಭಕ್ತಿ"
+    },
+    {
+        "word":  "ಬಾಗಿಲು",
+        "kannadaMeaning":  "ಬಾಗಿಲು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಬಾಗಿಲು, emotion, image, or experience.",
+        "pronunciation":  "ಬಾಗಿಲು"
+    },
+    {
+        "word":  "ಪ್ರೀತಿ",
+        "kannadaMeaning":  "ಪ್ರೀತಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಪ್ರೀತಿ, emotion, image, or experience.",
+        "pronunciation":  "ಪ್ರೀತಿ"
+    },
+    {
+        "word":  "ಮಳೆ",
+        "kannadaMeaning":  "ಮಳೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮಳೆ, emotion, image, or experience.",
+        "pronunciation":  "ಮಳೆ"
+    },
+    {
+        "word":  "ಸತ್ಯ",
+        "kannadaMeaning":  "ಸತ್ಯ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸತ್ಯ, emotion, image, or experience.",
+        "pronunciation":  "ಸತ್ಯ"
+    },
+    {
+        "word":  "ಹೆಜ್ಜೆ",
+        "kannadaMeaning":  "ಹೆಜ್ಜೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಹೆಜ್ಜೆ, emotion, image, or experience.",
+        "pronunciation":  "ಹೆಜ್ಜೆ"
+    },
+    {
+        "word":  "ಹೂವು",
+        "kannadaMeaning":  "ಹೂವು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಹೂವು, emotion, image, or experience.",
+        "pronunciation":  "ಹೂವು"
+    },
+    {
+        "word":  "ಉಸಿರು",
+        "kannadaMeaning":  "ಉಸಿರು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಉಸಿರು, emotion, image, or experience.",
+        "pronunciation":  "ಉಸಿರು"
+    },
+    {
+        "word":  "ಜೀವನ",
+        "kannadaMeaning":  "ಜೀವನ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಜೀವನ, emotion, image, or experience.",
+        "pronunciation":  "ಜೀವನ"
+    },
+    {
+        "word":  "ರಾಗ",
+        "kannadaMeaning":  "ರಾಗ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ರಾಗ, emotion, image, or experience.",
+        "pronunciation":  "ರಾಗ"
+    },
+    {
+        "word":  "ಶಾಂತಿ",
+        "kannadaMeaning":  "ಶಾಂತಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಶಾಂತಿ, emotion, image, or experience.",
+        "pronunciation":  "ಶಾಂತಿ"
+    },
+    {
+        "word":  "ಕಾಯಕ",
+        "kannadaMeaning":  "ಕಾಯಕ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕಾಯಕ, emotion, image, or experience.",
+        "pronunciation":  "ಕಾಯಕ"
+    },
+    {
+        "word":  "ಕಾವ್ಯ",
+        "kannadaMeaning":  "ಕಾವ್ಯ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕಾವ್ಯ, emotion, image, or experience.",
+        "pronunciation":  "ಕಾವ್ಯ"
+    },
+    {
+        "word":  "ಚೈತನ್ಯ",
+        "kannadaMeaning":  "ಚೈತನ್ಯ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಚೈತನ್ಯ, emotion, image, or experience.",
+        "pronunciation":  "ಚೈತನ್ಯ"
+    },
+    {
+        "word":  "ಚಿಲುಮೆ",
+        "kannadaMeaning":  "ಚಿಲುಮೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಚಿಲುಮೆ, emotion, image, or experience.",
+        "pronunciation":  "ಚಿಲುಮೆ"
+    },
+    {
+        "word":  "ಮನೆ",
+        "kannadaMeaning":  "ಮನೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮನೆ, emotion, image, or experience.",
+        "pronunciation":  "ಮನೆ"
+    },
+    {
+        "word":  "ದೀಪ",
+        "kannadaMeaning":  "ದೀಪ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ದೀಪ, emotion, image, or experience.",
+        "pronunciation":  "ದೀಪ"
+    },
+    {
+        "word":  "ಬೆಳಗು",
+        "kannadaMeaning":  "ಬೆಳಗು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಬೆಳಗು, emotion, image, or experience.",
+        "pronunciation":  "ಬೆಳಗು"
+    },
+    {
+        "word":  "ಹಾಡು",
+        "kannadaMeaning":  "ಹಾಡು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಹಾಡು, emotion, image, or experience.",
+        "pronunciation":  "ಹಾಡು"
+    },
+    {
+        "word":  "ಅಂತರಂಗ",
+        "kannadaMeaning":  "ಅಂತರಂಗ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಅಂತರಂಗ, emotion, image, or experience.",
+        "pronunciation":  "ಅಂತರಂಗ"
+    },
+    {
+        "word":  "ಮುತ್ತು",
+        "kannadaMeaning":  "ಮುತ್ತು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮುತ್ತು, emotion, image, or experience.",
+        "pronunciation":  "ಮುತ್ತು"
+    },
+    {
+        "word":  "ಕನ್ನಡ",
+        "kannadaMeaning":  "ಕನ್ನಡ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕನ್ನಡ, emotion, image, or experience.",
+        "pronunciation":  "ಕನ್ನಡ"
+    },
+    {
+        "word":  "ಕಿರಣ",
+        "kannadaMeaning":  "ಕಿರಣ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕಿರಣ, emotion, image, or experience.",
+        "pronunciation":  "ಕಿರಣ"
+    },
+    {
+        "word":  "ಸಂಜೆ",
+        "kannadaMeaning":  "ಸಂಜೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸಂಜೆ, emotion, image, or experience.",
+        "pronunciation":  "ಸಂಜೆ"
+    },
+    {
+        "word":  "ಸ್ವರ",
+        "kannadaMeaning":  "ಸ್ವರ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸ್ವರ, emotion, image, or experience.",
+        "pronunciation":  "ಸ್ವರ"
+    },
+    {
+        "word":  "ಹೃದಯ",
+        "kannadaMeaning":  "ಹೃದಯ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಹೃದಯ, emotion, image, or experience.",
+        "pronunciation":  "ಹೃದಯ"
+    },
+    {
+        "word":  "ಸೇತುವೆ",
+        "kannadaMeaning":  "ಸೇತುವೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸೇತುವೆ, emotion, image, or experience.",
+        "pronunciation":  "ಸೇತುವೆ"
+    },
+    {
+        "word":  "ಕಾಡು",
+        "kannadaMeaning":  "ಕಾಡು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕಾಡು, emotion, image, or experience.",
+        "pronunciation":  "ಕಾಡು"
+    },
+    {
+        "word":  "ಮಧುರ",
+        "kannadaMeaning":  "ಮಧುರ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮಧುರ, emotion, image, or experience.",
+        "pronunciation":  "ಮಧುರ"
+    },
+    {
+        "word":  "ನೆಲ",
+        "kannadaMeaning":  "ನೆಲ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ನೆಲ, emotion, image, or experience.",
+        "pronunciation":  "ನೆಲ"
+    },
+    {
+        "word":  "ನಂಬಿಕೆ",
+        "kannadaMeaning":  "ನಂಬಿಕೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ನಂಬಿಕೆ, emotion, image, or experience.",
+        "pronunciation":  "ನಂಬಿಕೆ"
+    },
+    {
+        "word":  "ದಯೆ",
+        "kannadaMeaning":  "ದಯೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ದಯೆ, emotion, image, or experience.",
+        "pronunciation":  "ದಯೆ"
+    },
+    {
+        "word":  "ಸಮತೆ",
+        "kannadaMeaning":  "ಸಮತೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸಮತೆ, emotion, image, or experience.",
+        "pronunciation":  "ಸಮತೆ"
+    },
+    {
+        "word":  "ಸೂರ್ಯ",
+        "kannadaMeaning":  "ಸೂರ್ಯ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸೂರ್ಯ, emotion, image, or experience.",
+        "pronunciation":  "ಸೂರ್ಯ"
+    },
+    {
+        "word":  "ಗಗನ",
+        "kannadaMeaning":  "ಗಗನ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಗಗನ, emotion, image, or experience.",
+        "pronunciation":  "ಗಗನ"
+    },
+    {
+        "word":  "ನಿಶೆ",
+        "kannadaMeaning":  "ನಿಶೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ನಿಶೆ, emotion, image, or experience.",
+        "pronunciation":  "ನಿಶೆ"
+    },
+    {
+        "word":  "ನಕ್ಷತ್ರ",
+        "kannadaMeaning":  "ನಕ್ಷತ್ರ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ನಕ್ಷತ್ರ, emotion, image, or experience.",
+        "pronunciation":  "ನಕ್ಷತ್ರ"
+    },
+    {
+        "word":  "ಕಾಲ",
+        "kannadaMeaning":  "ಕಾಲ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕಾಲ, emotion, image, or experience.",
+        "pronunciation":  "ಕಾಲ"
+    },
+    {
+        "word":  "ಕರೆ",
+        "kannadaMeaning":  "ಕರೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕರೆ, emotion, image, or experience.",
+        "pronunciation":  "ಕರೆ"
+    },
+    {
+        "word":  "ಕಣ್ಣೀರು",
+        "kannadaMeaning":  "ಕಣ್ಣೀರು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕಣ್ಣೀರು, emotion, image, or experience.",
+        "pronunciation":  "ಕಣ್ಣೀರು"
+    },
+    {
+        "word":  "ಹಬ್ಬ",
+        "kannadaMeaning":  "ಹಬ್ಬ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಹಬ್ಬ, emotion, image, or experience.",
+        "pronunciation":  "ಹಬ್ಬ"
+    },
+    {
+        "word":  "ಸರೋವರ",
+        "kannadaMeaning":  "ಸರೋವರ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸರೋವರ, emotion, image, or experience.",
+        "pronunciation":  "ಸರೋವರ"
+    },
+    {
+        "word":  "ಪಯಣ",
+        "kannadaMeaning":  "ಪಯಣ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಪಯಣ, emotion, image, or experience.",
+        "pronunciation":  "ಪಯಣ"
+    },
+    {
+        "word":  "ಪಾಠ",
+        "kannadaMeaning":  "ಪಾಠ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಪಾಠ, emotion, image, or experience.",
+        "pronunciation":  "ಪಾಠ"
+    },
+    {
+        "word":  "ದಾಸ",
+        "kannadaMeaning":  "ದಾಸ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ದಾಸ, emotion, image, or experience.",
+        "pronunciation":  "ದಾಸ"
+    },
+    {
+        "word":  "ಧ್ವನಿ",
+        "kannadaMeaning":  "ಧ್ವನಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಧ್ವನಿ, emotion, image, or experience.",
+        "pronunciation":  "ಧ್ವನಿ"
+    },
+    {
+        "word":  "ವಚನ",
+        "kannadaMeaning":  "ವಚನ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ವಚನ, emotion, image, or experience.",
+        "pronunciation":  "ವಚನ"
+    },
+    {
+        "word":  "ತ್ರಿಪದಿ",
+        "kannadaMeaning":  "ತ್ರಿಪದಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ತ್ರಿಪದಿ, emotion, image, or experience.",
+        "pronunciation":  "ತ್ರಿಪದಿ"
+    },
+    {
+        "word":  "ಮಲ್ಲಿಗೆ",
+        "kannadaMeaning":  "ಮಲ್ಲಿಗೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮಲ್ಲಿಗೆ, emotion, image, or experience.",
+        "pronunciation":  "ಮಲ್ಲಿಗೆ"
+    },
+    {
+        "word":  "ಪರಿಮಳ",
+        "kannadaMeaning":  "ಪರಿಮಳ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಪರಿಮಳ, emotion, image, or experience.",
+        "pronunciation":  "ಪರಿಮಳ"
+    },
+    {
+        "word":  "ರಥ",
+        "kannadaMeaning":  "ರಥ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ರಥ, emotion, image, or experience.",
+        "pronunciation":  "ರಥ"
+    },
+    {
+        "word":  "ಅಕ್ಕ",
+        "kannadaMeaning":  "ಅಕ್ಕ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಅಕ್ಕ, emotion, image, or experience.",
+        "pronunciation":  "ಅಕ್ಕ"
+    },
+    {
+        "word":  "ಅರಿವು",
+        "kannadaMeaning":  "ಅರಿವು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಅರಿವು, emotion, image, or experience.",
+        "pronunciation":  "ಅರಿವು"
+    },
+    {
+        "word":  "ಬಸವ",
+        "kannadaMeaning":  "ಬಸವ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಬಸವ, emotion, image, or experience.",
+        "pronunciation":  "ಬಸವ"
+    },
+    {
+        "word":  "ಸರ್ವಜ್ಞ",
+        "kannadaMeaning":  "ಸರ್ವಜ್ಞ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸರ್ವಜ್ಞ, emotion, image, or experience.",
+        "pronunciation":  "ಸರ್ವಜ್ಞ"
+    },
+    {
+        "word":  "ಕುಪ್ಪಳಿ",
+        "kannadaMeaning":  "ಕುಪ್ಪಳಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕುಪ್ಪಳಿ, emotion, image, or experience.",
+        "pronunciation":  "ಕುಪ್ಪಳಿ"
+    },
+    {
+        "word":  "ಧಾರವಾಡ",
+        "kannadaMeaning":  "ಧಾರವಾಡ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಧಾರವಾಡ, emotion, image, or experience.",
+        "pronunciation":  "ಧಾರವಾಡ"
+    },
+    {
+        "word":  "ಕಾಗಿನೆಲೆ",
+        "kannadaMeaning":  "ಕಾಗಿನೆಲೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಕಾಗಿನೆಲೆ, emotion, image, or experience.",
+        "pronunciation":  "ಕಾಗಿನೆಲೆ"
+    },
+    {
+        "word":  "ಮಲೆನಾಡು",
+        "kannadaMeaning":  "ಮಲೆನಾಡು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮಲೆನಾಡು, emotion, image, or experience.",
+        "pronunciation":  "ಮಲೆನಾಡು"
+    },
+    {
+        "word":  "ಮಂಜು",
+        "kannadaMeaning":  "ಮಂಜು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮಂಜು, emotion, image, or experience.",
+        "pronunciation":  "ಮಂಜು"
+    },
+    {
+        "word":  "ಮೈಸೂರು",
+        "kannadaMeaning":  "ಮೈಸೂರು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮೈಸೂರು, emotion, image, or experience.",
+        "pronunciation":  "ಮೈಸೂರು"
+    },
+    {
+        "word":  "ಅಮೃತ",
+        "kannadaMeaning":  "ಅಮೃತ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಅಮೃತ, emotion, image, or experience.",
+        "pronunciation":  "ಅಮೃತ"
+    },
+    {
+        "word":  "ರೂಪ",
+        "kannadaMeaning":  "ರೂಪ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ರೂಪ, emotion, image, or experience.",
+        "pronunciation":  "ರೂಪ"
+    },
+    {
+        "word":  "ನಾಮ",
+        "kannadaMeaning":  "ನಾಮ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ನಾಮ, emotion, image, or experience.",
+        "pronunciation":  "ನಾಮ"
+    },
+    {
+        "word":  "ಅನಿಕೇತನ",
+        "kannadaMeaning":  "ಅನಿಕೇತನ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಅನಿಕೇತನ, emotion, image, or experience.",
+        "pronunciation":  "ಅನಿಕೇತನ"
+    },
+    {
+        "word":  "ಅಹಂಕಾರ",
+        "kannadaMeaning":  "ಅಹಂಕಾರ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಅಹಂಕಾರ, emotion, image, or experience.",
+        "pronunciation":  "ಅಹಂಕಾರ"
+    },
+    {
+        "word":  "ಶರಣ",
+        "kannadaMeaning":  "ಶರಣ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಶರಣ, emotion, image, or experience.",
+        "pronunciation":  "ಶರಣ"
+    },
+    {
+        "word":  "ಭಾವ",
+        "kannadaMeaning":  "ಭಾವ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಭಾವ, emotion, image, or experience.",
+        "pronunciation":  "ಭಾವ"
+    },
+    {
+        "word":  "ಸ್ಮರಣೆ",
+        "kannadaMeaning":  "ಸ್ಮರಣೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸ್ಮರಣೆ, emotion, image, or experience.",
+        "pronunciation":  "ಸ್ಮರಣೆ"
+    },
+    {
+        "word":  "ಮನುಜ",
+        "kannadaMeaning":  "ಮನುಜ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮನುಜ, emotion, image, or experience.",
+        "pronunciation":  "ಮನುಜ"
+    },
+    {
+        "word":  "ಸಂಸ್ಕೃತಿ",
+        "kannadaMeaning":  "ಸಂಸ್ಕೃತಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸಂಸ್ಕೃತಿ, emotion, image, or experience.",
+        "pronunciation":  "ಸಂಸ್ಕೃತಿ"
+    },
+    {
+        "word":  "ಸಾಹಿತ್ಯ",
+        "kannadaMeaning":  "ಸಾಹಿತ್ಯ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸಾಹಿತ್ಯ, emotion, image, or experience.",
+        "pronunciation":  "ಸಾಹಿತ್ಯ"
+    },
+    {
+        "word":  "ಪದ್ಯ",
+        "kannadaMeaning":  "ಪದ್ಯ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಪದ್ಯ, emotion, image, or experience.",
+        "pronunciation":  "ಪದ್ಯ"
+    },
+    {
+        "word":  "ಛಂದಸ್ಸು",
+        "kannadaMeaning":  "ಛಂದಸ್ಸು ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಛಂದಸ್ಸು, emotion, image, or experience.",
+        "pronunciation":  "ಛಂದಸ್ಸು"
+    },
+    {
+        "word":  "ಲಯ",
+        "kannadaMeaning":  "ಲಯ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಲಯ, emotion, image, or experience.",
+        "pronunciation":  "ಲಯ"
+    },
+    {
+        "word":  "ವಿರಹ",
+        "kannadaMeaning":  "ವಿರಹ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ವಿರಹ, emotion, image, or experience.",
+        "pronunciation":  "ವಿರಹ"
+    },
+    {
+        "word":  "ಸೌಂದರ್ಯ",
+        "kannadaMeaning":  "ಸೌಂದರ್ಯ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಸೌಂದರ್ಯ, emotion, image, or experience.",
+        "pronunciation":  "ಸೌಂದರ್ಯ"
+    },
+    {
+        "word":  "ವಿಶ್ವ",
+        "kannadaMeaning":  "ವಿಶ್ವ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ವಿಶ್ವ, emotion, image, or experience.",
+        "pronunciation":  "ವಿಶ್ವ"
+    },
+    {
+        "word":  "ಮಾನವತೆ",
+        "kannadaMeaning":  "ಮಾನವತೆ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮಾನವತೆ, emotion, image, or experience.",
+        "pronunciation":  "ಮಾನವತೆ"
+    },
+    {
+        "word":  "ಧ್ಯಾನ",
+        "kannadaMeaning":  "ಧ್ಯಾನ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಧ್ಯಾನ, emotion, image, or experience.",
+        "pronunciation":  "ಧ್ಯಾನ"
+    },
+    {
+        "word":  "ಮುಕ್ತಿ",
+        "kannadaMeaning":  "ಮುಕ್ತಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಮುಕ್ತಿ, emotion, image, or experience.",
+        "pronunciation":  "ಮುಕ್ತಿ"
+    },
+    {
+        "word":  "ಭೂಮಿ",
+        "kannadaMeaning":  "ಭೂಮಿ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಭೂಮಿ, emotion, image, or experience.",
+        "pronunciation":  "ಭೂಮಿ"
+    },
+    {
+        "word":  "ಆತ್ಮ",
+        "kannadaMeaning":  "ಆತ್ಮ ಪದವು ಕಾವ್ಯದಲ್ಲಿ ಆಳವಾದ ಭಾವ, ಅನುಭವ ಅಥವಾ ಚಿತ್ರವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "englishMeaning":  "A poetic idea related to ಆತ್ಮ, emotion, image, or experience.",
+        "pronunciation":  "ಆತ್ಮ"
+    }
+]
